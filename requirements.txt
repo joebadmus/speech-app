@@ -1,0 +1,28 @@
+# Core audio and speech processing
+PyAudio==0.2.11
+SpeechRecognition==3.10.0
+pyttsx3==2.90
+
+# AI and speech services
+openai-whisper==20231117
+azure-cognitiveservices-speech==1.34.0
+elevenlabs==0.2.26
+
+# System integration
+pynput==1.7.6
+pyautogui==0.9.54
+pyperclip==1.8.2
+
+# GUI framework
+PyQt6==6.6.1
+
+# Utilities
+PyYAML==6.0.1
+python-dotenv==1.0.0
+asyncio-mqtt==0.16.1
+
+# Development and testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+black==23.11.0
+flake8==6.1.0

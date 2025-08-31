@@ -1,0 +1,76 @@
+# Speech-to-Text Application Configuration
+
+# Audio Settings
+audio:
+  sample_rate: 16000
+  chunk_size: 1024
+  channels: 1
+  format: "int16"
+  input_device: null  # null = default device
+  output_device: null
+
+# Speech Recognition Settings
+speech:
+  engine: "whisper"  # whisper, azure, google
+  language: "en-US"
+  timeout: 5.0
+  phrase_time_limit: 10.0
+  
+  # Whisper Settings
+  whisper:
+    model: "base"  # tiny, base, small, medium, large
+    device: "cpu"  # cpu or cuda
+    
+  # Azure Settings
+  azure:
+    region: "eastus"
+    subscription_key: ""
+    
+  # Google Settings
+  google:
+    api_key: ""
+
+# Text-to-Speech Settings
+tts:
+  engine: "pyttsx3"  # pyttsx3, elevenlabs, azure
+  voice: "default"
+  rate: 150
+  volume: 0.9
+  
+  # ElevenLabs Settings
+  elevenlabs:
+    api_key: ""
+    voice_id: ""
+
+# Hotkey Settings
+hotkeys:
+  activate: ["ctrl"]  # Hold Ctrl to activate
+  deactivate: ["ctrl", "shift", "q"]
+  pause: ["ctrl", "shift", "p"]
+
+# System Integration
+system:
+  text_insertion_method: "clipboard"  # clipboard, typing, both
+  typing_delay: 0.01  # seconds between characters
+  confirm_insertion: true
+  max_text_length: 1000
+
+# UI Settings
+ui:
+  system_tray: true
+  show_notifications: true
+  theme: "dark"  # light, dark, system
+  
+# Logging
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  file: "speech_app.log"
+  max_size: "10MB"
+  backup_count: 5
+
+# Security
+security:
+  require_confirmation: true
+  log_all_actions: true
+  rate_limit_requests: true
+  max_requests_per_minute: 60
